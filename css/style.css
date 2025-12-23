@@ -1,0 +1,127 @@
+/*Fondo Color*/
+body {
+  background-color: #fdfcfb;
+}
+
+/*NavBar*/
+.my_navbar {
+  background-color: #fdfcfb;
+}
+
+/* Heros*/
+#Hero-Escritorio{
+background-image: url(../img/hero.png);
+min-height: 100vh;
+background-size: cover;
+background-position: center;
+}
+#Hero-Tablet{
+ background-image: url(../img/hero\ tablet.png); 
+ min-height: 100vh;
+ background-size: cover;
+ background-position: center;
+}
+
+#hero-mobile{
+  background-image: url(../img/hero\ mobile\ 2.0.png);
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-titulo-subtitulo{
+  color: #8D0B29;
+}
+
+
+/*sección servicios*/
+#servicios {
+  background-color: #F9E7EB;
+}
+
+.card-servicio {
+  background-color: #fdfcfb;
+  width: 21rem;
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.card-servicio:hover {
+  transform: translateY(-10px);
+}
+
+/*Formulario*/
+#Formulario{
+  background-image: url(../img/Fondo\ formulario.png);
+  background-size: cover;
+  background-position: center;
+}
+
+
+/*footer*/
+#footer {
+  background-color: #D95F7B;
+  min-height: 450px;
+  color: white;
+}
+
+.redes-sociales {
+  display: inline-block;
+  transition: transform 0.3s ease;
+  text-decoration: none;
+}
+
+.redes-sociales:hover {
+  transform: translateY(-5px);
+}
+
+
+/*general*/
+h2 {
+  font-weight: 600
+}
+
+p {
+  font-weight: 500;
+}
+
+/*Botones*/
+
+.btn-curly {
+  background-color: #C7103A;
+  border-color: #C7103A;
+  color: white;
+  border: none;
+}
+
+.btn-curly:hover {
+  background-color: #a30d31;
+  border-color: #a30d31;
+  color: white;
+}
+
+
+.btn-cita {
+  background-color: #C7103A;
+  border-color: #C7103A;
+  color: #fff;
+}
+
+.btn-cita:hover {
+  background-color: #a30d31;
+  /* un poco más oscuro */
+  border-color: #a30d31;
+}
+
+.hero {
+  aspect-ratio: 9/16;
+  /* estilo pantallas móviles */
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-brand img {
+  max-height: 50px;
+}
